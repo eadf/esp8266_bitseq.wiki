@@ -6,7 +6,7 @@
 
 ![](https://github.com/eadf/esp8266_bitseq/blob/master/doc/watt-22.png)
 
-The power meter sends 70 (sometimes 71) packages of 8 bytes every second. Those packages are separated by 47ms.
+The power meter sends 70 (sometimes 71) packages of 8 bytes every second. Those blocks are separated by 47ms.
 This is a massive amount of bits (4480 to 4544) compared to the really useful data - the last 24 bits that contains the watt measurement.
 
 [Kalle Löfgren](http://gizmosnack.blogspot.se/2014/10/power-plug-energy-meter-hack.html) shows how to extract the voltage as well, and from that the amperage can be calculated. But i decided that was not needed in this version.
