@@ -28,4 +28,6 @@ You can power the caliper with two diodes and a 400:ish ohm resistor. Try to fin
 
 A description on how to build an [inverting amplifier can be found at this blog](https://sites.google.com/site/marthalprojects/home/arduino/arduino-reads-digital-caliper). This signal can be used by the code if you just flip a boolean indicating negative logic. 
 Or you can connect the signal to a inverting schmitt trigger inverter (SN74HC14N or similar) and you'll get a non-inverted clean signal.
+
+A [TXB0108 Bidirectional Voltage-Level Translator](http://www.ti.com/product/txb0108) works too.
  
