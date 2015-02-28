@@ -18,5 +18,9 @@ Unlike the caliper the serial data does not seem to contain any information abou
 
 #circuit
 
-The interfacing hardware is identical to the [caliper](caliper). Look at this [blog](https://hackaday.io/project/511-digital-dial-indicator-cnc-surface-probe/log/814-the-digital-dial-indicator-and-how-to-read-from-it) too see how the pins are arranged.
+The interfacing hardware is identical to the [caliper](caliper) except that a TXB0108 does not work :( 
+
+If you put the signal through a schmitt trigger the signal quality will improve significantly.
+
+Look at this [blog](https://hackaday.io/project/511-digital-dial-indicator-cnc-surface-probe/log/814-the-digital-dial-indicator-and-how-to-read-from-it) too see how the pins are arranged.
 
